@@ -3,7 +3,7 @@
 // Una vacante pasa a "Vigente" solo cuando la bina la verificó, tiene consentimiento y se llenan publicada/vence.
 // Fechas en formato AAAA-MM-DD. vence = publicada + vigenciaDias.
 const CONFIG = {
-  whatsapp: "527717482748",            // número de la bina con lada, ej. "5217711234567". Vacío = sin enlace directo.
+  whatsapp: "527717482746",            // número de la bina con lada, ej. "5217711234567". Vacío = sin enlace directo.
   vigenciaDias: 4,         // Protocolo v1.2 (26/11/2026): publicadas el 26/11, vencen el 30/11
   actualizado: "26/11/2026"
 };

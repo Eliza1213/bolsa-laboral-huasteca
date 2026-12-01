@@ -5,16 +5,22 @@
 const CONFIG = {
   whatsapp: "527717482746",            // número de la bina con lada, ej. "5217711234567". Vacío = sin enlace directo.
   vigenciaDias: 4,         // Protocolo v1.2 (26/11/2026): publicadas el 26/11, vencen el 30/11
-  actualizado: "26/11/2026"
+  actualizado: "01/12/2026 (se agregó la vacante de demostración DEMO1; V01 a V06 no cambiaron)"
 };
 
 const VACANTES = [
+  { id: "DEMO1", negocio: "Negocio de demostración (ficticio)", codigoNegocio: "DEMO", puesto: "VACANTE DE DEMOSTRACIÓN (ficticia)",
+    comunidad: "Huejutla", giro: "Demostración (ficticia)", jornada: "No aplica",
+    sueldo: "No aplica (vacante ficticia)", horario: "No aplica",
+    requisitos: "Vacante ficticia para probar el recorrido del PMV durante la revisión. No es una oferta real ni forma parte de la prueba.",
+    donde: "No aplica.",
+    publicada: "2026-12-01", vence: "2027-01-31", estado: "Vigente" },
   { id: "V01", negocio: "Tacos de guisado", codigoNegocio: "N01", puesto: "Atención en puesto de tacos de guisado",
     comunidad: "Huejutla", giro: "Alimentos / Restaurantes", jornada: "Tiempo completo",
     sueldo: "$150 por día", horario: "Lunes a viernes, 9:00 a 15:00",
     requisitos: "Buena presentación y responsable.",
     donde: "CECyTEH plantel Huejutla.",
-    publicada: "2026-11-26", vence: "2026-12-02", estado: "Vigente" },
+    publicada: "2026-11-28", vence: "2026-12-02", estado: "Vigente" },
   { id: "V02", negocio: "Venta de nieve", codigoNegocio: "N02", puesto: "Venta en negocio de nieve",
     comunidad: "Huejutla", giro: "Alimentos / Restaurantes", jornada: "Tiempo completo",
     sueldo: "$300 por día", horario: "7:00 a 15:00 (días por WhatsApp)",
